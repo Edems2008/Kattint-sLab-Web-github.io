@@ -95,10 +95,29 @@ h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); letter-spacing: -0.025em; line-heigh
   background: var(--surface); border: 1px solid var(--line);
   border-radius: var(--radius); padding: 28px;
 }
-.card h3 { font-size: 1.15rem; letter-spacing: -0.01em; margin-bottom: 8px; }
+.card-flex {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.card h3 { font-size: 1.15rem; letter-spacing: -0.01em; margin-bottom: 6px; }
 .card p { color: var(--muted); font-size: 0.96rem; }
 
-/* Kattintható kártya (az egész kártya link) */
+.card p.price {
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: var(--text);
+  letter-spacing: -0.015em;
+  margin-bottom: 12px;
+}
+.price-note {
+  display: inline-block;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+/* Kattintható kártya */
 a.card {
   display: block;
   cursor: pointer;
@@ -127,6 +146,23 @@ a.card:focus-visible {
 
 .for-whom { margin-top: 20px; color: var(--muted); font-size: 0.95rem; }
 .for-whom strong { color: var(--text); font-weight: 600; }
+
+.card-footer-note {
+  margin-top: 22px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--accent);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.card-footer-note .meta {
+  font-size: 0.82rem;
+  font-weight: 400;
+  color: var(--muted);
+}
 
 /* Folyamat */
 .step { padding: 0 4px; }
