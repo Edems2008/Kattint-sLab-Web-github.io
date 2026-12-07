@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weboldalak, amik működnek</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <a href="#" class="logo">Edems<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#szolgaltatasok">Szolgáltatások</a></li>
+        <li><a href="#folyamat">Folyamat</a></li>
+        <li><a href="#munkak">Munkák</a></li>
+        <li><a href="#gyik">GYIK</a></li>
+      </ul>
+      <a href="#kapcsolat" class="btn btn-primary btn-sm">Kapcsolat</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <div class="hero">
+      <div class="container">
+        <span class="eyebrow">Egyedi fejlesztés</span>
+        <h1>Weboldalak, amik <em>tényleg működnek</em></h1>
+        <p class="lead">Gyors, reszponzív oldalak és webes alkalmazások az ötlettől a kész megoldásig.</p>
+        <div class="actions">
+          <a href="#kapcsolat" class="btn btn-primary">Ajánlatkérés</a>
+          <a href="#munkak" class="btn btn-ghost">Munkáim</a>
+        </div>
+        <ul class="trust">
+          <li>Gyors átfutás</li>
+          <li>Mobilbarát</li>
+          <li>Átlátható árazás</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Szolgáltatások -->
+    <section id="szolgaltatasok">
+      <div class="container">
+        <p class="label">Szolgáltatások</p>
+        <h2>Miben tudok segíteni</h2>
+        <p class="sub">Két fő terület, amiben a legtöbbet tudok nyújtani.</p>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 20h8"/></svg>
+            </div>
+            <h3>Bemutatkozó oldalak</h3>
+            <p>Egyoldalas vagy kisebb, többoldalas weboldal vállalkozásoknak.</p>
+            <ul class="list">
+              <li>Reszponzív kialakítás</li>
+              <li>Kapcsolatfelvételi űrlap</li>
+              <li>Alap SEO beállítások</li>
+            </ul>
+            <p class="for-whom"><strong>Kinek ajánlom:</strong> induló vállalkozásoknak, egyéni vállalkozóknak.</p>
+          </div>
+
+          <div class="card">
+            <div class="icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            </div>
+            <h3>Webshopok</h3>
+            <p>Egyedi webáruház termékkezeléssel és admin felülettel.</p>
+            <ul class="list">
+              <li>Termék- és rendeléskezelés</li>
+              <li>Admin felület</li>
+              <li>Egyedi design</li>
+            </ul>
+            <p class="for-whom"><strong>Kinek ajánlom:</strong> kisebb boltoknak, akik saját megoldást szeretnének.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Folyamat -->
+    <section id="folyamat">
+      <div class="container">
+        <p class="label">Folyamat</p>
+        <h2>Hogyan dolgozunk együtt</h2>
+        <p class="sub">Egyszerű, átlátható lépések az első beszélgetéstől a kész oldalig.</p>
+
+        <div class="grid-3">
+          <div class="step">
+            <div class="step-num">01</div>
+            <h3>Egyeztetés</h3>
+            <p>Megbeszéljük, mire van szükséged, és mi a cél.</p>
+          </div>
+          <div class="step">
+            <div class="step-num">02</div>
+            <h3>Fejlesztés</h3>
+            <p>Elkészítem az oldalt, közben folyamatosan látod az állását.</p>
+          </div>
+          <div class="step">
+            <div class="step-num">03</div>
+            <h3>Átadás</h3>
+            <p>Finomítjuk, kipróbáljuk, majd élesítjük az oldalt.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Munkák: 2 kattintható kártya -->
+    <section id="munkak">
+      <div class="container">
+        <p class="label">Munkák</p>
+        <h2>Válogatott projektek</h2>
+        <p class="sub">Kattints bármelyik kártyára, és átviszlek a projekt oldalára.</p>
+
+        <div class="grid-2">
+          <!-- A href-eket cseréld a saját linkjeidre! -->
+          <a href="https://edems2008.github.io/gumihalB/" class="card" target="_blank" rel="noopener">
+            <div class="work-thumb"><img src="gumihal.png" alt="Gumihal"></div>
+            <h3>Bemutatkozó landing oldal</h3>
+            <p>Egyoldalas oldal kiemelt ajánlattal, gyors navigációval és kapcsolatfelvételi blokkal.</p>
+            <div class="tags">
+              <span class="tag">Weboldal</span>
+              <span class="tag">Reszponzív</span>
+            </div>
+          </a>
+
+          <a href="https://edems2008.github.io/" class="card" target="_blank" rel="noopener">
+            <div class="work-thumb"><img src="edems2008.png" alt="Edems2008"></div>
+            <h3>Webshop</h3>
+            <p>Termékoldalak, kosár és admin felület egy kisebb webáruházhoz.</p>
+            <div class="tags">
+              <span class="tag">PHP</span>
+              <span class="tag">SQLite</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- GYIK -->
+    <section id="gyik">
+      <div class="container">
+        <p class="label">GYIK</p>
+        <h2>Gyakori kérdések</h2>
+        <div class="faq" style="margin-top:28px">
+          <details>
+            <summary>Mennyi idő alatt készül el egy oldal?</summary>
+            <p>Egy egyszerű bemutatkozó oldal általában néhány nap, a bonyolultabb projektek tovább tartanak.</p>
+          </details>
+          <details>
+            <summary>Mobilon is jól fog működni?</summary>
+            <p>Igen, minden oldal reszponzív, telefonra, tabletre és gépre is optimalizálva.</p>
+          </details>
+          <details>
+            <summary>Utólag módosítható?</summary>
+            <p>Persze, az átadás után is tudunk változtatni vagy bővíteni az oldalon.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kapcsolat -->
+    <section id="kapcsolat">
+      <div class="container">
+        <div class="cta">
+          <h2>Kezdjünk el dolgozni</h2>
+          <p>Írj nekem pár sort az ötletedről, és hamarosan jelentkezem.</p>
+          <div class="actions">
+            <a href="mailto:pelda@pelda.hu" class="btn btn-primary">Üzenet küldése</a>
+            <a href="#munkak" class="btn btn-ghost">Munkáim megnézése</a>
+          </div>
+          <p class="cta-mail">pelda@pelda.hu</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <span>© 2026 Edems</span>
+      <span>Minden jog fenntartva</span>
+    </div>
+  </footer>
+
+</body>
+</html>
