@@ -12,12 +12,17 @@
     <div class="container nav">
       <a href="#" class="logo">Edems<span>.</span></a>
       <ul class="nav-links">
-        <li><a href="#szolgaltatasok">Szolgáltatások</a></li>
-        <li><a href="#folyamat">Folyamat</a></li>
-        <li><a href="#munkak">Munkák</a></li>
-        <li><a href="#gyik">GYIK</a></li>
+        <li><a href="#szolgaltatasok" data-i18n="nav.services">Szolgáltatások</a></li>
+        <li><a href="#folyamat" data-i18n="nav.process">Folyamat</a></li>
+        <li><a href="#munkak" data-i18n="nav.work">Munkák</a></li>
+        <li><a href="#gyik" data-i18n="nav.faq">GYIK</a></li>
       </ul>
-      <a href="#kapcsolat" class="btn btn-primary btn-sm">Kapcsolat</a>
+      <div class="nav-right">
+        <button type="button" class="lang-switch" id="langSwitch" aria-label="Change language / Nyelv váltása">
+          <span data-lang="hu">HU</span><span data-lang="en">EN</span>
+        </button>
+        <a href="#kapcsolat" class="btn btn-primary btn-sm" data-i18n="nav.contact">Kapcsolat</a>
+      </div>
     </div>
   </header>
 
@@ -25,17 +30,17 @@
     <!-- Hero -->
     <div class="hero">
       <div class="container">
-        <span class="eyebrow">Egyedi fejlesztés</span>
-        <h1>Weboldalak, amik <em>tényleg működnek</em></h1>
-        <p class="lead">Gyors, reszponzív oldalak és webes alkalmazások az ötlettől a kész megoldásig.</p>
+        <span class="eyebrow" data-i18n="hero.eyebrow">Egyedi fejlesztés</span>
+        <h1 data-i18n="hero.title">Weboldalak, amik <em>tényleg működnek</em></h1>
+        <p class="lead" data-i18n="hero.lead">Gyors, reszponzív oldalak és webes alkalmazások az ötlettől a kész megoldásig.</p>
         <div class="actions">
-          <a href="#kapcsolat" class="btn btn-primary">Ajánlatkérés</a>
-          <a href="#munkak" class="btn btn-ghost">Munkáim</a>
+          <a href="#kapcsolat" class="btn btn-primary" data-i18n="hero.quote">Ajánlatkérés</a>
+          <a href="#munkak" class="btn btn-ghost" data-i18n="hero.work">Munkáim</a>
         </div>
         <ul class="trust">
-          <li>Gyors átfutás</li>
-          <li>Mobilbarát</li>
-          <li>Átlátható árazás</li>
+          <li data-i18n="hero.t1">Gyors átfutás</li>
+          <li data-i18n="hero.t2">Mobilbarát</li>
+          <li data-i18n="hero.t3">Átlátható árazás</li>
         </ul>
       </div>
     </div>
@@ -43,9 +48,9 @@
     <!-- Szolgáltatások -->
     <section id="szolgaltatasok">
       <div class="container">
-        <p class="label">Szolgáltatások</p>
-        <h2>Miben tudok segíteni</h2>
-        <p class="sub">Három fő terület, amiben a legtöbbet tudok nyújtani. A feltüntetett árak irányadóak – a pontos összeg az igények felmérése után alakul ki.</p>
+        <p class="label" data-i18n="services.label">Szolgáltatások</p>
+        <h2 data-i18n="services.title">Miben tudok segíteni</h2>
+        <p class="sub" data-i18n="services.sub">Három fő terület, amiben a legtöbbet tudok nyújtani.</p>
 
         <div class="grid-3">
           <div class="card card-flex">
@@ -53,20 +58,16 @@
               <div class="icon">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 20h8"/></svg>
               </div>
-              <h3>Bemutatkozó oldalak</h3>
-              <p>Egyoldalas vagy kisebb, többoldalas weboldal vállalkozásoknak.</p>
+              <h3 data-i18n="s1.title">Bemutatkozó oldalak</h3>
+              <p data-i18n="s1.desc">Egyoldalas vagy kisebb, többoldalas weboldal vállalkozásoknak.</p>
               <ul class="list">
-                <li>Reszponzív, mobilbarát kialakítás</li>
-                <li>Kapcsolatfelvételi űrlap</li>
-                <li>Alapvető technikai és on-page SEO beállítások</li>
-                <li>Díjmentes rövid egyeztetés és árajánlat</li>
+                <li data-i18n="s1.l1">Reszponzív kialakítás</li>
+                <li data-i18n="s1.l2">Kapcsolatfelvételi űrlap</li>
+                <li data-i18n="s1.l3">Alap SEO beállítások</li>
               </ul>
-              <p class="for-whom"><strong>Kinek ajánlom:</strong> induló vállalkozásoknak, egyéni vállalkozóknak.</p>
+              <p class="for-whom" data-i18n="s1.for"><strong>Kinek ajánlom:</strong> induló vállalkozásoknak, egyéni vállalkozóknak.</p>
             </div>
-            <div class="card-footer-note">
-              <span>Egyszeri fizetés</span>
-              <span class="meta">Várható átfutás: 2–3 hét</span>
-            </div>
+            <div class="card-footer-note" data-i18n="s.once">Egyszeri fizetés</div>
           </div>
 
           <div class="card card-flex">
@@ -74,20 +75,16 @@
               <div class="icon">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
               </div>
-              <h3>Webshopok</h3>
-              <p>Egyedi webáruház termékkezeléssel és átlátható admin felülettel.</p>
+              <h3 data-i18n="s2.title">Webshopok</h3>
+              <p data-i18n="s2.desc">Egyedi webáruház termékkezeléssel és admin felülettel.</p>
               <ul class="list">
-                <li>Termék- és rendeléskezelés</li>
-                <li>Admin felület és alapvető használati útmutató</li>
-                <li>Egyedi design és fizetési/szállítási alapbeállítások</li>
-                <li>A tárhely, domain és fizetőkapu-díjak ezen felül értendők</li>
+                <li data-i18n="s2.l1">Termék- és rendeléskezelés</li>
+                <li data-i18n="s2.l2">Admin felület</li>
+                <li data-i18n="s2.l3">Egyedi design</li>
               </ul>
-              <p class="for-whom"><strong>Kinek ajánlom:</strong> kisebb boltoknak, akik saját megoldást szeretnének.</p>
+              <p class="for-whom" data-i18n="s2.for"><strong>Kinek ajánlom:</strong> kisebb boltoknak, akik saját megoldást szeretnének.</p>
             </div>
-            <div class="card-footer-note">
-              <span>Egyszeri fizetés</span>
-              <span class="meta">Várható átfutás: 3–5 hét</span>
-            </div>
+            <div class="card-footer-note" data-i18n="s.once">Egyszeri fizetés</div>
           </div>
 
           <div class="card card-flex">
@@ -95,20 +92,17 @@
               <div class="icon">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg>
               </div>
-              <h3>Hirdetéskezelés + weboldalak</h3>
-              <p>Havi díjas megoldás, amely a hirdetések mellett magában foglalja a weboldal vagy webshop készítését is – attól függően, mire van szükséged.</p>
+              <h3 data-i18n="s3.title">Hirdetéskezelés + weboldalak</h3>
+              <p data-i18n="s3.desc">Havi díjas megoldás, amely a hirdetések mellett magában foglalja a weboldal vagy webshop készítését is – attól függően, mire van szükséged.</p>
               <ul class="list">
-                <li>Hirdetéskezelés a választott platformokon (Facebook, TikTok, YouTube, Instagram)</li>
-                <li>Weboldal- vagy webshopkészítés és karbantartás a havi árban</li>
-                <li>Folyamatos hirdetéskészítés átgondolt szövegezéssel és kreatívokkal</li>
-                <li>Technikai és on-page SEO-optimalizálás a jobb keresőbeli láthatóságért</li>
+                <li data-i18n="s3.l1">Hirdetéskezelés az általad választott platformokon (Facebook, TikTok, YouTube, Instagram)</li>
+                <li data-i18n="s3.l2">Weboldal- vagy webshopkészítés a havi árban</li>
+                <li data-i18n="s3.l3">Folyamatos hirdetéskészítés átgondolt szövegezéssel és a legjobban kiválasztott képekkel</li>
+                <li data-i18n="s3.l4">A weboldal előrébb helyezése a Google találatai között</li>
               </ul>
-              <p class="for-whom"><strong>Kinek ajánlom:</strong> azoknak, akik havi rendszerességgel szeretnének ügyfeleket szerezni és láthatóbbá válni.</p>
+              <p class="for-whom" data-i18n="s3.for"><strong>Kinek ajánlom:</strong> azoknak, akik havi rendszerességgel szeretnének ügyfeleket szerezni és láthatóbbá válni.</p>
             </div>
-            <div class="card-footer-note">
-              <span>Havi fizetés (külön hirdetési kerettel)</span>
-              <span class="meta">Minimum 3 hónapos együttműködés</span>
-            </div>
+            <div class="card-footer-note" data-i18n="s.monthly">Havi fizetés</div>
           </div>
         </div>
       </div>
@@ -117,25 +111,25 @@
     <!-- Folyamat -->
     <section id="folyamat">
       <div class="container">
-        <p class="label">Folyamat</p>
-        <h2>Hogyan dolgozunk együtt</h2>
-        <p class="sub">Egyszerű, átlátható lépések az első beszélgetéstől a kész oldalig.</p>
+        <p class="label" data-i18n="process.label">Folyamat</p>
+        <h2 data-i18n="process.title">Hogyan dolgozunk együtt</h2>
+        <p class="sub" data-i18n="process.sub">Egyszerű, átlátható lépések az első beszélgetéstől a kész oldalig.</p>
 
         <div class="grid-3">
           <div class="step">
             <div class="step-num">01</div>
-            <h3>Egyeztetés</h3>
-            <p>Megbeszéljük, mire van szükséged, és mi a cél.</p>
+            <h3 data-i18n="p1.title">Egyeztetés</h3>
+            <p data-i18n="p1.desc">Megbeszéljük, mire van szükséged, és mi a cél.</p>
           </div>
           <div class="step">
             <div class="step-num">02</div>
-            <h3>Fejlesztés</h3>
-            <p>Elkészítem az oldalt, közben folyamatosan látod az állását.</p>
+            <h3 data-i18n="p2.title">Fejlesztés</h3>
+            <p data-i18n="p2.desc">Elkészítem az oldalt, közben folyamatosan látod az állását.</p>
           </div>
           <div class="step">
             <div class="step-num">03</div>
-            <h3>Átadás</h3>
-            <p>Finomítjuk, kipróbáljuk, majd élesítjük az oldalt.</p>
+            <h3 data-i18n="p3.title">Átadás</h3>
+            <p data-i18n="p3.desc">Finomítjuk, kipróbáljuk, majd élesítjük az oldalt.</p>
           </div>
         </div>
       </div>
@@ -144,25 +138,25 @@
     <!-- Munkák: 2 kattintható kártya -->
     <section id="munkak">
       <div class="container">
-        <p class="label">Munkák</p>
-        <h2>Válogatott projektek</h2>
-        <p class="sub">Kattints bármelyik kártyára, és átviszlek a projekt oldalára.</p>
+        <p class="label" data-i18n="work.label">Munkák</p>
+        <h2 data-i18n="work.title">Válogatott projektek</h2>
+        <p class="sub" data-i18n="work.sub">Kattints bármelyik kártyára, és átviszlek a projekt oldalára.</p>
 
         <div class="grid-2">
           <a href="https://edems2008.github.io/gumihalB/" class="card" target="_blank" rel="noopener">
             <div class="work-thumb"><img src="gumihal.png" alt="Gumihal"></div>
-            <h3>Bemutatkozó landing oldal</h3>
-            <p>Egyoldalas oldal kiemelt ajánlattal, gyors navigációval és kapcsolatfelvételi blokkal.</p>
+            <h3 data-i18n="w1.title">Bemutatkozó landing oldal</h3>
+            <p data-i18n="w1.desc">Egyoldalas oldal kiemelt ajánlattal, gyors navigációval és kapcsolatfelvételi blokkal.</p>
             <div class="tags">
-              <span class="tag">Weboldal</span>
-              <span class="tag">Reszponzív</span>
+              <span class="tag" data-i18n="w1.t1">Weboldal</span>
+              <span class="tag" data-i18n="w1.t2">Reszponzív</span>
             </div>
           </a>
 
           <a href="https://edems2008.github.io/" class="card" target="_blank" rel="noopener">
-            <div class="work-thumb"><img src="Edems2008.png" alt="Edems2008"></div>
-            <h3>Webshop</h3>
-            <p>Termékoldalak, kosár és admin felület egy kisebb webáruházhoz.</p>
+            <div class="work-thumb"><img src="edems2008.png" alt="Edems2008"></div>
+            <h3 data-i18n="w2.title">Webshop</h3>
+            <p data-i18n="w2.desc">Termékoldalak, kosár és admin felület egy kisebb webáruházhoz.</p>
             <div class="tags">
               <span class="tag">PHP</span>
               <span class="tag">SQLite</span>
@@ -175,20 +169,20 @@
     <!-- GYIK -->
     <section id="gyik">
       <div class="container">
-        <p class="label">GYIK</p>
-        <h2>Gyakori kérdések</h2>
+        <p class="label" data-i18n="faq.label">GYIK</p>
+        <h2 data-i18n="faq.title">Gyakori kérdések</h2>
         <div class="faq" style="margin-top:28px">
           <details>
-            <summary>Mennyi idő alatt készül el egy oldal?</summary>
-            <p>Egy bemutatkozó oldal általában 2–3 hét alatt készül el, egy egyedi webshop pedig 3–5 hetet vesz igénybe az igényektől és a tartalmak (szövegek, képek) rendelkezésre állásától függően. A fejlesztés közben folyamatosan látod az aktuális verziót, így végig követheted a haladást.</p>
+            <summary data-i18n="faq.q1">Mennyi idő alatt készül el egy oldal?</summary>
+            <p data-i18n="faq.a1">Egy egyszerű bemutatkozó oldal általában 1-2 hét, a bonyolultabb projektek tovább tartanak.</p>
           </details>
           <details>
-            <summary>Mobilon is jól fog működni?</summary>
-            <p>Igen, azon vagyok, hogy a weboldalaim jól működjenek telefonon, tableten, laptopon, asztali gépen – és minden más eszközön is.</p>
+            <summary data-i18n="faq.q2">Mobilon is jól fog működni?</summary>
+            <p data-i18n="faq.a2">Igen, azon vagyok, hogy a weboldalaim jól működjenek telefonon, tableten, laptopon, asztali gépen – és minden más eszközön is.</p>
           </details>
           <details>
-            <summary>Utólag módosítható?</summary>
-            <p>Persze, az átadás után is tudunk változtatni vagy bővíteni az oldalon – főleg, ha hirdetéskezelést is kér az ügyfél. Ebben ugyanis már benne van a weboldal karbantartása is, ami magában foglalja a módosítást és a javítást, valamint – ha van – az adatbázis, az ügyfélszolgálat vagy az AI megfigyelését és ellenőrzését.</p>
+            <summary data-i18n="faq.q3">Utólag módosítható?</summary>
+            <p data-i18n="faq.a3">Persze, az átadás után is tudunk változtatni vagy bővíteni az oldalon – főleg, ha hirdetéskezelést is kér az ügyfél. Ebben ugyanis már benne van a weboldal karbantartása is, ami magában foglalja a módosítást és a javítást, valamint – ha van – az adatbázis, az ügyfélszolgálat vagy az AI megfigyelését és ellenőrzését.</p>
           </details>
         </div>
       </div>
@@ -198,11 +192,15 @@
     <section id="kapcsolat">
       <div class="container">
         <div class="cta">
-          <h2>Kezdjünk el dolgozni</h2>
-          <p>Írj nekem pár sort az ötletedről, és hamarosan jelentkezem.</p>
+          <h2 data-i18n="cta.title">Kezdjünk el dolgozni</h2>
+          <p data-i18n="cta.text">Írj nekem pár sort az ötletedről, és hamarosan jelentkezem.</p>
           <div class="actions">
-            <a href="mailto:kattintaslabweb@gmail.com" class="btn btn-primary">Üzenet küldése</a>
-            <a href="#munkak" class="btn btn-ghost">Munkáim megnézése</a>
+            <a href="mailto:kattintaslabweb@gmail.com" class="btn btn-primary" data-i18n="cta.send">Üzenet küldése</a>
+            <a href="https://www.facebook.com/profile.php?id=61597285884350" class="btn btn-ghost" target="_blank" rel="noopener">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-.9.4-1.7 1.8-1.7h1.6V3.8s-1.4-.3-2.8-.3c-2.8 0-4.5 1.7-4.5 4.7v2.3H6.8v3.3h2.8V22h3.9z"/></svg>
+              Facebook
+            </a>
+            <a href="#munkak" class="btn btn-ghost" data-i18n="cta.see">Munkáim megnézése</a>
           </div>
           <p class="cta-mail">kattintaslabweb@gmail.com</p>
         </div>
@@ -213,9 +211,10 @@
   <footer>
     <div class="container">
       <span>© 2026 Edems</span>
-      <span>Minden jog fenntartva</span>
+      <span data-i18n="footer.rights">Minden jog fenntartva</span>
     </div>
   </footer>
 
+  <script src="i18n.js"></script>
 </body>
 </html>
